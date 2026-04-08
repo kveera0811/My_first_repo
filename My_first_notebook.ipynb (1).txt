@@ -1,0 +1,54 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iGlrfKInohb3",
+        "outputId": "c102f76f-3cad-4198-a495-6261a8fd5da6"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "hello world \n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"hello world \")"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Hardware refers to the physical parts of a computer that you can see and touch.\n",
+        "Software refers to the programs or instructions that tell the hardware what to do.\n",
+        "Examples:\n",
+        "Hardware example: Keyboard (a physical device used to input data)\n",
+        "Software example: Microsoft Word (a program used to create and edit documents)"
+      ],
+      "metadata": {
+        "id": "LReSmKvSp6vu"
+      }
+    }
+  ]
+}
